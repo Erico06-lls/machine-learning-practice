@@ -119,27 +119,6 @@ uv run streamlit run app.py
 
 Cette commande permet de démarrer l'application web Streamlit localement.
 
-## 🎓 Ce que j'ai appris
-
-- Comprendre le fonctionnement et l'architecture d'un agent IA.
-- Construire des outils Python capables d'interroger une base de données.
-- Écrire des requêtes SQL paramétrées pour éviter les injections SQL.
-- Manipuler une base de données SQLite avec Python.
-- Exploiter des documents PDF pour extraire des informations utiles.
-- Utiliser des embeddings pour représenter des textes sous forme de vecteurs.
-- Calculer une similarité cosinus pour effectuer une recherche sémantique.
-- Construire une fonction de sélection d'hôtels basée sur les préférences utilisateur.
-- Implémenter une boucle de décision avec des conditions `if`, `elif` et `else`.
-- Utiliser `max()` avec `lambda` pour sélectionner les activités les plus coûteuses.
-- Définir des règles d'arbitrage entre le choix des hôtels et les activités.
-- Explorer des dates alternatives pour améliorer les propositions de voyage.
-- Utiliser des tuples pour effectuer des comparaisons multicritères.
-- Conserver un journal des décisions prises par un agent.
-- Effectuer des insertions SQL avec `INSERT INTO` et `commit()`.
-- Mettre en place un mécanisme de confirmation avant une action importante.
-- Développer une interface web interactive avec Streamlit.
-- Utiliser `uv` pour gérer l'environnement Python et exécuter une application.
-
 ## 🚀 Bilan
 
 Ce projet m'a permis de découvrir concrètement l'**IA agentique** et de comprendre qu'un agent intelligent ne se limite pas à produire une réponse : il peut rechercher des informations, utiliser des outils, prendre des décisions, réévaluer ses choix et effectuer des actions selon des règles définies.
@@ -147,5 +126,3 @@ Ce projet m'a permis de découvrir concrètement l'**IA agentique** et de compre
 Il m'a également permis de réutiliser plusieurs notions abordées dans les projets précédents, notamment SQL, les embeddings et la recherche sémantique, pour construire un système plus complet.
 
 Enfin, le passage du notebook à une application Streamlit m'a permis de mettre en pratique le développement d'une interface utilisateur autour d'un système intelligent.
-
-**Projet réalisé dans le cadre du Cahier de Vacances Data & IA 2026 de Machine Learnia.**
